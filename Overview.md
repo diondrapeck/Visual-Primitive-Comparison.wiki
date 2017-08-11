@@ -1,0 +1,11 @@
+Welcome to the wiki for my 2017 summer internship project with Microsoft Research!
+
+### Project Description
+
+My advisors, Lester Mackey, Genevieve Patterson, and Vasilis Syrgkanis, and I propose a method to compare the visual primitives used by radiologists and convolutional neural networks (CNNs) for the identiﬁcation of diseased tissue in mammograms. Using the latest advances in neural network interpretability, we investigate the visual primitives used by two diﬀerent CNNs, a baseline model and our own high-performance model, to perform automatic medical diagnosis. By visualizing the phenomena identiﬁed by diagnosis CNNs and interviewing specialists about the CNNs’ behavior, we compare visual factors used by radiologists and automatic systems. Our proposed method yields insights into improving accuracy and interpretability in automatic diagnosis systems.
+
+###  Motivation
+
+Many state-of-the-art CNNs can now match and even supersede human performance on generic recognition tasks;1 however, these signiﬁcant advances in discriminative ability have been achieved in part by deepening nets which compounds computational obscurity. Due to the depth and complexity of CNN, they are often criticized as black boxes. Lack of intepretability prevents CNNs from being used for scientiﬁc exploration of medical phenomena. Medical applications are also heavily dependent on a sense of trust between patient and practitioner, which can be impeded by monolithic automatic diagnosis systems. Thus, automated image diagnosis provides a compelling opportunity to investigate both the discriminatory ability of state-of-the-art CNNs as well as the diﬀerence between factors used by humans and automatic systems. 
+
+By using canonical network activation visualization techniques, we investigate the potential of CNNs to provide insight into image-based diagnostics. Given the level of trust required for medical applications, we also examine how visualization techniques may help us conﬁrm that neural networks can “diagnose” in a human-interpretable fashion. Understanding the classiﬁcation behavior of CNNs may reveal similarities and diﬀerences between the diagnostic processes of human radiologists and automated systems, potentially yielding insights that help both do their job more accurately and responsibly.
