@@ -1,0 +1,1 @@
+To gain a richer understanding of which visual primitives CNNs use to automate diagnosis, we passed images from the Digital Database for Screening Mammography (DDSM) through two diﬀerent models and recorded their discrimination performance.4 We then evaluated the visual primitives that emerged for each model using Network Dissection, a novel visualization technique.3
